@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Síndrome metabólico: la madre de muchas enfermedades | Dr. Óscar Figueroa C.</title>
+<meta name="description" content="Qué es el síndrome metabólico, los 5 valores que lo definen, sus estadios, cifras de Guatemala y cómo prevenirlo a tiempo.">
+<meta name="author" content="Dr. Óscar Figueroa C.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Síndrome metabólico: la madre de muchas enfermedades">
+<meta property="og:description" content="Qué es el síndrome metabólico, los 5 valores que lo definen, sus estadios, cifras de Guatemala y cómo prevenirlo a tiempo.">
+<meta property="og:image" content="/img/blog-colesterol.jpg">
+<link rel="icon" href="/img/logo-corazon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+/* Layout: consultorio sereno — una columna que recorre el ciclo del paciente, de las tendencias al plan. */
+:root{
+  --perla:#F6F4F1; --blanco:#FFFFFF; --tinta:#2F343B; --suave:#5B626B;
+  --teal:#1F6273; --teal-claro:#6FB4C2; --dorado:#A88B52; --linea:#E3DED6; --banda:#1E3E48; --banda-txt:#EEF3F4;
+  --foto1:#D9E6E8; --foto2:#EDE6DA;
+  --display:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --body:'Nunito Sans', 'Segoe UI', Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --perla:#161B1E; --blanco:#1E2428; --tinta:#ECEAE6; --suave:#B3B8BD; --teal:#7EC3D0; --dorado:#CDB27A; --linea:#2F373C; --banda:#0F2A31; --banda-txt:#E6EEF0; --foto1:#22343A; --foto2:#2C2A25; color-scheme:dark}}
+:root[data-theme="dark"]{--perla:#161B1E; --blanco:#1E2428; --tinta:#ECEAE6; --suave:#B3B8BD; --teal:#7EC3D0; --dorado:#CDB27A; --linea:#2F373C; --banda:#0F2A31; --banda-txt:#E6EEF0; --foto1:#22343A; --foto2:#2C2A25; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--perla);color:var(--tinta);font-family:var(--body);font-size:17px;line-height:1.6}
+.w{max-width:1120px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px))}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.1;text-wrap:balance;margin:0;font-variant-numeric:lining-nums}
+p{margin:0}
+a{color:var(--teal)}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dorado);font-weight:700}
+.btn{display:inline-block;background:var(--teal);color:var(--blanco);text-decoration:none;font-weight:700;padding:14px 24px;border-radius:999px;font-size:15px;border:1px solid var(--teal)}
+.btn.alt{background:transparent;color:var(--teal)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--dorado);outline-offset:3px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:10;background:var(--perla)}
+.maqueta{background:var(--dorado);color:#fff;text-align:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px}
+header{position:sticky;top:env(safe-area-inset-top, 0px);background:var(--perla);border-bottom:1px solid var(--linea);z-index:5}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:12px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta)}
+.marca img{width:40px;height:auto}
+.marca b{font-family:var(--display);font-size:22px;font-weight:600;display:block;line-height:1}
+.marca small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dorado)}
+nav{display:flex;gap:22px;font-size:14px;font-weight:600}
+nav a{color:var(--suave);text-decoration:none}
+nav a:hover{color:var(--teal)}
+header .btn{padding:10px 18px;font-size:14px;white-space:nowrap;flex-shrink:0}
+header .btn .sm{display:none}
+.expande{margin-top:28px;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}
+.expande summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;font-weight:700;color:var(--teal)}
+.expande summary::-webkit-details-marker{display:none}
+.expande summary::after{content:"+";font-size:26px;line-height:1;font-weight:400;transition:transform .2s}
+.expande[open] summary::after{transform:rotate(45deg)}
+.expande summary:focus-visible{outline:3px solid var(--dorado);outline-offset:3px}
+.expande .grupos{margin-top:8px;padding-bottom:28px}
+section{padding-block:80px}
+/* hero */
+.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(44px,6.2vw,80px);margin-top:14px}
+.hero h1 em{color:var(--teal);font-style:italic}
+.hero .lead{font-size:20px;color:var(--suave);margin-top:20px;max-width:34ch}
+.hero .acc{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.modos-mini{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.modos-mini span{font-size:13px;font-weight:700;color:var(--teal);border:1px solid var(--linea);background:var(--blanco);padding:6px 12px;border-radius:999px}
+.retrato{margin:0;max-width:100%}
+.retrato img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:240px 240px 16px 16px;background:var(--foto2)}
+.retrato figcaption{margin-top:12px;font-size:14px;color:var(--suave)}
+/* tendencias */
+.tend{background:var(--blanco);border-block:1px solid var(--linea)}
+.tend h2{font-size:clamp(34px,4.6vw,56px);max-width:24ch;margin-top:12px}
+.tend .intro{color:var(--suave);max-width:62ch;margin-top:18px}
+.grupos{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}
+.grupo{min-width:0}
+.grupo h3{font-size:24px;color:var(--teal);margin-bottom:12px}
+.grupo ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.grupo li{font-size:14px;border:1px solid var(--linea);border-radius:999px;padding:5px 12px;color:var(--suave)}
+.remate{margin-top:44px;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:var(--perla);border-radius:16px;padding:28px}
+.remate p.q{font-family:var(--display);font-style:italic;font-size:clamp(24px,3vw,32px);line-height:1.25}
+.remate p.r{color:var(--suave);margin-top:8px}
+.remate .sello{width:72px;height:72px;border-radius:50%;background:var(--teal);display:grid;place-items:center}
+.remate .sello img{width:40px;filter:brightness(0) invert(1)}
+/* ciclo */
+.ciclo-sec{padding-bottom:16px}
+.ciclo-sec h2{font-size:clamp(34px,4.6vw,56px);max-width:22ch;margin-top:12px;font-style:italic}
+.ciclo-pasos{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:c}
+.ciclo-pasos li{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px;min-width:0;position:relative}
+.ciclo-pasos li b{font-family:var(--display);font-size:28px;font-weight:600;color:var(--teal)}
+.ciclo-pasos li span{color:var(--suave);font-size:15px;font-style:italic}
+.ciclo-pasos li em{font-style:normal;font-size:15px;border-top:1px solid var(--linea);padding-top:12px;margin-top:8px;color:var(--tinta)}
+.ciclo-pasos li em strong{color:var(--teal)}
+.rota{max-width:24ch}
+.rot-caja{display:inline-block}
+.rot{display:inline-block;color:var(--teal);font-style:italic;transition:opacity .35s ease,transform .35s ease}
+.rot.sale{opacity:0;transform:translateY(-12px)}
+.rot-lista{list-style:none;padding:0;margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap}
+.rot-lista li{font-size:14px;font-weight:700;border:1px solid var(--linea);border-radius:999px;padding:6px 14px;color:var(--suave);background:var(--blanco);transition:background .3s,color .3s}
+.rot-lista li.on{background:var(--teal);color:var(--blanco);border-color:var(--teal)}
+.porque{margin-top:22px;font-size:19px;color:var(--suave)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ciclo-cierre{margin-top:30px;font-family:var(--display);font-size:clamp(28px,3.4vw,40px);line-height:1.15}
+@media (max-width:700px){.ciclo-pasos{grid-template-columns:1fr 1fr}}
+/* dolores */
+.dolores .w{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.dolor{display:flex;flex-direction:column;gap:14px;min-width:0}
+.dolor h2{font-size:clamp(30px,3.6vw,42px)}
+.dolor p{color:var(--suave)}
+.dolor .cita{font-family:var(--display);font-style:italic;font-size:22px;color:var(--tinta);border-left:2px solid var(--dorado);padding-left:16px}
+.foto-ref{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/10;max-width:100%;background:linear-gradient(135deg,var(--foto1),var(--foto2));display:flex;align-items:flex-end;padding:14px}
+.foto-ref span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);background:var(--perla);padding:4px 10px;border-radius:999px}
+.foto-ref svg{position:absolute;inset:0;margin:auto;width:56px;height:56px;opacity:.35;color:var(--teal)}
+/* quien */
+.quien{background:var(--banda);color:var(--banda-txt)}
+.quien .top{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.quien h2{font-size:clamp(36px,5vw,60px)}
+.quien h2 em{font-style:italic;color:var(--teal-claro)}
+.quien .yo{font-family:var(--display);font-style:italic;font-size:24px;line-height:1.35;margin-top:22px;border-left:2px solid var(--dorado);padding-left:18px}
+.quien .yo small{display:block;font-family:var(--body);font-style:normal;font-size:13px;opacity:.7;margin-top:8px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.tres div{border-top:1px solid rgba(255,255,255,.25);padding-top:16px;min-width:0}
+.tres b{font-family:var(--display);font-size:30px;font-weight:600;display:block;color:#fff}
+.tres p{opacity:.85;font-size:15px;margin-top:6px}
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.cifras div{background:rgba(255,255,255,.06);border-radius:12px;padding:18px;min-width:0}
+.cifras strong{font-family:var(--display);font-size:38px;font-weight:600;display:block;line-height:1;font-variant-numeric:lining-nums;color:#fff}
+.cifras span{font-size:13px;opacity:.8}
+.cred{list-style:none;padding:0;margin:0}
+.cred li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.16);display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.cred li span:last-child{opacity:.7;font-size:13px;text-align:right}
+.resenas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.resenas blockquote{margin:0;background:rgba(255,255,255,.06);padding:20px;border-radius:12px;font-family:var(--display);font-size:20px;line-height:1.35}
+.resenas cite{display:block;font-family:var(--body);font-style:normal;font-size:13px;opacity:.7;margin-top:10px}
+/* consulta */
+.consulta h2{font-size:clamp(34px,4.5vw,52px);max-width:20ch;margin-top:12px}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.paso{background:var(--blanco);border:1px solid var(--linea);border-radius:14px;padding:24px;min-width:0}
+.paso b{font-family:var(--display);font-size:26px;font-weight:600;color:var(--teal);display:block;margin-bottom:6px}
+.paso p{color:var(--suave);font-size:15px}
+.precio{margin-top:28px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.precio strong{font-family:var(--display);font-size:44px;font-weight:600;font-variant-numeric:lining-nums}
+.precio span{color:var(--suave)}
+/* donde */
+.donde{background:var(--blanco);border-block:1px solid var(--linea)}
+.donde h2{font-size:clamp(34px,4.6vw,54px);max-width:22ch;margin-top:12px}
+.donde .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;margin-top:40px;align-items:stretch}
+.modos{display:flex;flex-direction:column;gap:22px}
+.modo{border-left:2px solid var(--teal-claro);padding-left:18px;min-width:0}
+.modo h3{font-size:28px}
+.modo p{color:var(--suave);font-size:15px;margin-top:4px}
+.mapa{border:1px solid var(--linea);border-radius:16px;overflow:hidden;background:var(--perla);display:flex;flex-direction:column;min-width:0}
+.mapa svg{width:100%;height:auto;display:block}
+.mapa .pie{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-top:1px solid var(--linea);flex-wrap:wrap}
+.mapa .pie b{font-size:15px}
+.mapa .pie small{display:block;color:var(--suave);font-size:13px}
+.mapa .pie a{font-weight:700;font-size:14px}
+/* blog */
+.blog h2{font-size:clamp(34px,4.6vw,54px);margin-top:12px}
+.blog .intro{color:var(--suave);margin-top:14px;max-width:60ch}
+.posts{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.post{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--tinta);min-width:0}
+.post .foto-ref{aspect-ratio:4/3}
+.post small{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dorado)}
+.post h3{font-size:24px}
+.post p{font-size:14px;color:var(--suave)}
+.post .leer{font-size:14px;font-weight:700;color:var(--teal)}
+.post:hover h3{color:var(--teal)}
+/* cierre */
+.cierre{text-align:left;background:var(--blanco);border-top:1px solid var(--linea)}
+.adios{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.adios li{font-family:var(--display);font-size:clamp(22px,2.6vw,30px);color:var(--suave)}
+.adios s{text-decoration-color:var(--dorado);text-decoration-thickness:2px}
+.adios li.si{color:var(--blanco);background:var(--teal);border-radius:999px;padding:2px 18px;font-style:italic}
+.voces{margin-top:56px;border-top:1px solid var(--linea);padding-top:32px}
+.voces-tit{font-size:15px;color:var(--suave)}
+.voces-tit strong{font-family:var(--display);font-size:30px;color:var(--teal);margin-right:6px;font-variant-numeric:lining-nums}
+.voces-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:18px}
+.voces blockquote{margin:0;background:var(--perla);border-radius:14px;padding:22px;font-family:var(--display);font-size:22px;line-height:1.3;min-width:0}
+.voces cite{display:block;font-family:var(--body);font-style:normal;font-size:13px;color:var(--suave);margin-top:10px}
+@media (max-width:700px){.voces-grid{grid-template-columns:1fr}}
+.cierre h2{font-size:clamp(42px,6.4vw,74px)}
+.cierre p.sub{color:var(--suave);font-size:19px;margin-top:16px;max-width:46ch}
+.cierre .acc{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.tel{font-variant-numeric:tabular-nums;color:var(--suave);user-select:all}
+footer{padding-block:28px;font-size:13px;color:var(--suave);border-top:1px solid var(--linea)}
+footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* articulo */
+.articulo{padding-block:56px}
+.articulo .w{max-width:760px}
+.articulo .volver{font-size:14px;font-weight:700;text-decoration:none}
+.articulo h1{font-size:clamp(38px,5.4vw,58px);margin-top:18px}
+.articulo .meta{color:var(--suave);font-size:14px;margin-top:14px}
+.articulo .foto-ref{margin-top:28px}
+.articulo .cuerpo{margin-top:32px;display:flex;flex-direction:column;gap:18px;font-size:18px;line-height:1.7}
+.articulo .cuerpo h2{font-size:30px;margin-top:10px}
+.articulo .nota{font-size:14px;color:var(--suave);border-top:1px solid var(--linea);padding-top:18px;margin-top:12px}
+.articulo .cta{margin-top:28px;background:var(--blanco);border:1px solid var(--linea);border-radius:16px;padding:26px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.articulo .cta p{font-family:var(--display);font-size:26px;line-height:1.2}
+@media (max-width:900px){
+  nav{display:none}
+  .grupos{grid-template-columns:1fr 1fr}
+  .posts{grid-template-columns:1fr 1fr}
+  .cifras{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .hero .w,.dolores .w,.quien .top,.donde .grid,.tres,.resenas{grid-template-columns:1fr}
+  .pasos,.grupos,.posts{grid-template-columns:1fr}
+  .retrato{max-width:360px}
+  section{padding-block:56px}
+  header .btn{padding:9px 14px;font-size:13px}
+  header .btn .lg{display:none}
+  header .btn .sm{display:inline}
+  .marca b{font-size:19px}
+  .marca img{width:32px}
+  .marca small{font-size:10px}
+  .remate{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* fotos con archivo */
+.foto-ref img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.foto-ref span{position:relative;z-index:2}
+.foto-ref:has(img) span{display:none}
+/* tendencias v2 */
+.tend-top{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.tend-top .foto-ref{aspect-ratio:4/3}
+.ticker{margin-top:48px;display:flex;flex-direction:column;gap:12px;overflow:hidden;border-block:1px solid var(--linea);padding-block:18px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.tk-fila{overflow:hidden}
+.tk-pista{display:flex;gap:12px;width:max-content;animation:tk 60s linear infinite}
+.tk-fila.rev .tk-pista{animation-direction:reverse;animation-duration:70s}
+.tk-pista span{white-space:nowrap;font-family:var(--display);font-size:24px;color:var(--suave);border:1px solid var(--linea);border-radius:999px;padding:6px 18px;background:var(--perla)}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tk-pista{animation:none}}
+.tend-guia{margin-top:48px;max-width:62ch}
+.tend-guia h3{font-size:clamp(28px,3.4vw,40px)}
+.tend-guia p{color:var(--suave);margin-top:10px}
+.grupo p{font-size:14px;color:var(--suave);margin-bottom:12px}
+.remate .q{font-family:var(--display);font-style:italic;font-size:clamp(24px,3vw,32px);line-height:1.25}
+/* ciclo v2 */
+.ciclo-top{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+.ciclo-top .foto-ref{aspect-ratio:4/5}
+.divisor{display:flex;align-items:center;gap:20px;margin-top:64px}
+.divisor span{flex:1;height:1px;background:var(--linea)}
+.divisor img{width:44px}
+.dolores{background:var(--blanco);border-block:1px solid var(--linea)}
+/* quien v2 */
+.quien .top{grid-template-columns:.8fr 1.2fr}
+.perfil{margin:0}
+.perfil .foto-ref{aspect-ratio:4/5;border-radius:16px}
+.quien .cred{margin-top:28px}
+/* consulta */
+.consulta h2 em{font-style:italic;color:var(--teal)}
+@media (max-width:700px){.tend-top,.ciclo-top{grid-template-columns:1fr}.quien .top{grid-template-columns:1fr}.perfil{max-width:360px}}
+</style>
+<style>
+.articulo .cuerpo ul.resumen,.articulo .cuerpo ul.lista{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.tabla-wrap{overflow-x:auto}
+.articulo table.crit{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.articulo table.crit th{text-align:left;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);border-bottom:2px solid var(--linea);padding:10px 12px}
+.articulo table.crit td{border-bottom:1px solid var(--linea);padding:12px;vertical-align:top}
+.articulo table.crit td:first-child{font-weight:700;white-space:nowrap}
+.faq{border-top:1px solid var(--linea);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:18px}
+.faq p{margin-top:10px}
+.autor{display:flex;gap:16px;align-items:center;margin-top:26px;padding:18px 20px;border:1px solid var(--linea);border-radius:16px;background:var(--blanco)}
+.autor img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.autor b{display:block;font-size:16px}
+.autor span{display:block;font-size:14px;color:var(--suave);line-height:1.5}
+.relacionado{font-size:16px;border-left:3px solid var(--teal);padding:6px 0 6px 16px}
+.relacionado a{color:var(--teal);font-weight:700}
+.fuentes{border-top:1px solid var(--linea);padding-top:18px;margin-top:12px;font-size:14px;line-height:1.6}
+.fuentes h3{font-size:20px;margin-bottom:8px}
+.fuentes ol{padding-left:20px;margin:0}
+.fuentes a{color:var(--teal);word-break:break-word}
+</style>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Síndrome metabólico: la madre de muchas enfermedades", "description": "Qué es el síndrome metabólico, los 5 valores que lo definen, sus estadios, cifras de Guatemala y cómo prevenirlo a tiempo.", "datePublished": "2026-12-17", "inLanguage": "es-GT", "author": {"@type": "Person", "name": "Dr. Óscar Figueroa C.", "jobTitle": "Médico internista, especialista en diabetes y síndrome metabólico"}, "keywords": "síndrome metabólico, síndrome cardiorrenal metabólico, criterios síndrome metabólico, Guatemala"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se diagnostica el síndrome metabólico?", "acceptedAnswer": {"@type": "Answer", "text": "Con 3 o más de estos 5 criterios: cintura abdominal elevada, triglicéridos de 150 mg/dL o más, colesterol HDL bajo, presión de 130/85 mmHg o más y glucosa en ayunas de 100 mg/dL o más."}}, {"@type": "Question", "name": "¿Tener solo la cintura elevada o los triglicéridos altos ya es síndrome metabólico?", "acceptedAnswer": {"@type": "Answer", "text": "No por sí solo, pero es una alerta clara para evaluar el resto de componentes metabólicos en consulta y actuar a tiempo."}}, {"@type": "Question", "name": "¿Por qué me siento cansado o de mal genio si todavía no tengo un diagnóstico grave?", "acceptedAnswer": {"@type": "Answer", "text": "Porque la inflamación de bajo grado y las alteraciones metabólicas pueden afectar la energía, el sueño y el estado de ánimo antes de que ocurra un evento mayor. Aun así, el cansancio tiene muchas causas, y los exámenes son los que aclaran."}}, {"@type": "Question", "name": "¿Conviene hacerse chequeos aunque me sienta bien?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Muchos desajustes metabólicos avanzan en silencio durante años, y el chequeo anual ayuda a detectarlos temprano."}}]}]</script>
+</head>
+<body>
+<header><div class="w">
+  <a class="marca" href="/#inicio"><img src="/img/logo-corazon.png" alt=""><span><b>Dr. Óscar Figueroa C.</b><small>Salud metabólica</small></span></a>
+  <nav aria-label="Secciones"><a href="/#tendencias">Tendencias</a><a href="/#doctor">El doctor</a><a href="/#consulta">Consulta</a><a href="/#blog">Blog</a><a href="/#agenda">Agenda</a></nav>
+  <a class="btn" href="/#agenda"><span class="lg">Agendar consulta</span><span class="sm">Agendar</span></a>
+</div></header>
+<main>
+<article class="articulo"><div class="w">
+  <a class="volver" href="/#blog">← Volver al blog</a>
+  <h1>Síndrome metabólico: la madre de muchas enfermedades</h1>
+  <p class="meta">Peso y metabolismo · 7 min de lectura · 17 de diciembre de 2026</p>
+  <div class="autor"><img src="/img/dr-figueroa-portada.jpg" alt="Dr. Óscar Figueroa C." onerror="this.remove()"><div><b>Dr. Óscar Figueroa C.</b><span>Médico internista · Especialista en diabetes y síndrome metabólico (UFM) · Colegiado 24266. Atiende en zona 10, a domicilio y por videollamada.</span></div></div>
+  <div class="foto-ref" role="img" aria-label="Foto del artículo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 7"/></svg><img src="/img/blog-colesterol.jpg" alt="Síndrome metabólico: la madre de muchas enfermedades" onerror="this.remove()"><span>Foto referencial</span></div>
+  <div class="cuerpo">
+    <p>Cuando hablamos de síndrome metabólico, en consulta te digo que es como la madre de muchos problemas metabólicos que se van acumulando en silencio. Una inflamación constante de bajo grado, que es cuando el cuerpo mantiene una respuesta de alerta prolongada sin que haya una infección aguda, va armando una cadena de males que conviene frenar cuanto antes.</p>
+    <p>Es una condición que suele despertar poco interés, pero es la que está detrás de los desenlaces que tanto nos asustan, como un infarto al corazón o un derrame cerebral. Un análisis de 87 estudios con casi un millón de pacientes encontró que tener síndrome metabólico se asocia con alrededor del doble de riesgo cardiovascular, incluidos el infarto y el derrame cerebral. Atenderlo a tiempo en consulta —en zona 10, a domicilio o por videollamada— es la mejor forma de cambiar el rumbo.</p>
+    <h2>¿Da síntomas el síndrome metabólico?</h2>
+    <p>En la calle y en consulta escucho a mucha gente decir que anda hecha leña, cansada todo el día, inflada o de mal genio y con poca paciencia. Muchas veces pensamos que es solo estrés, desvelo o la rutina, pero detrás puede haber un desajuste metabólico que ya está afectando la energía y los vasos sanguíneos.</p>
+    <p>Ahora bien, muchas personas con síndrome metabólico no sienten nada, y el cansancio también tiene otras causas. Por eso no basta con cómo te sentís: lo que confirma o descarta el diagnóstico son tus medidas y tus exámenes.</p>
+    <h2>Qué es el síndrome metabólico y cómo se diagnostica</h2>
+    <p>El síndrome metabólico no es una sola enfermedad, sino un conjunto de alteraciones conectadas entre sí. Según la definición internacional, se diagnostica cuando una persona tiene <b>3 o más de estos 5 criterios</b>:</p>
+    <div class="tabla-wrap"><table class="crit"><tr><th>Criterio</th><th>Valor de alerta</th></tr>
+<tr><td>Cintura abdominal</td><td>90 cm o más en hombres y 80 cm o más en mujeres (referencia para población latina)</td></tr>
+<tr><td>Triglicéridos</td><td>150 mg/dL o más en ayunas, o estar en tratamiento para bajarlos</td></tr>
+<tr><td>Colesterol HDL bajo</td><td>Menos de 40 mg/dL en hombres y menos de 50 mg/dL en mujeres, o estar en tratamiento</td></tr>
+<tr><td>Presión arterial</td><td>130/85 mmHg o más, o estar en tratamiento para la presión</td></tr>
+<tr><td>Glucosa en ayunas</td><td>100 mg/dL o más, o estar en tratamiento para el azúcar</td></tr></table></div>
+    <p>Tener solo uno o dos no es síndrome metabólico, pero sí es una alerta para revisar el resto a tiempo.</p>
+    <h2>Por qué hoy también se llama síndrome cardiorrenal metabólico</h2>
+    <p>Hoy también lo abordamos como síndrome cardiorrenal metabólico (CKM, por sus siglas en inglés), porque la evidencia muestra que el exceso de grasa corporal, la resistencia a la insulina, el corazón y los riñones no funcionan por separado: se influyen unos a otros y aceleran el riesgo cardiovascular si no se intervienen a tiempo. En junio de 2026, la American Heart Association, el American College of Cardiology y las asociaciones de diabetes y de riñón publicaron la primera guía dedicada a este síndrome.</p>
+    <p>Esa guía lo ordena por estadios, que definen cada cuánto hacer controles y qué tan intensivo debe ser el manejo:</p>
+    <ul class='lista'><li><b>Estadio 0:</b> sin factores de riesgo.</li><li><b>Estadio 1:</b> exceso de grasa corporal, sobre todo abdominal, o grasa que ya no funciona bien.</li><li><b>Estadio 2:</b> factores de riesgo metabólicos (triglicéridos altos, presión alta, diabetes, síndrome metabólico) o enfermedad renal crónica.</li><li><b>Estadio 3:</b> daño en el corazón o las arterias que todavía no da síntomas.</li><li><b>Estadio 4:</b> enfermedad del corazón ya establecida, como un infarto o insuficiencia cardiaca.</li></ul>
+    <p>Además de los cinco criterios, en consulta revisamos el colesterol LDL o la apoB, y marcadores del riñón como la filtración glomerular estimada y la albúmina en la orina.</p>
+    <p>En la presión arterial, la guía AHA/ACC 2025 indica que en hipertensión estadio 1 (de 130/80 a 139/89 mmHg) se inicien medicamentos junto con cambios de hábitos si el riesgo cardiovascular calculado es de 7.5% o más, o si la presión no se controla tras 3 a 6 meses de cambios de hábitos.</p>
+    <p>En consulta no vemos un número aislado: ubicamos en qué estadio estás y analizamos cómo se combinan estos datos en tu cuerpo y en tu historia familiar. Detectarlos temprano permite cortar la cadena antes de que se sumen más daños.</p>
+    <h2>El síndrome metabólico en Guatemala</h2>
+    <p>Las cifras en Guatemala muestran que estos factores de riesgo ya son muy frecuentes. Según datos presentados por la Secretaría de Seguridad Alimentaria y Nutricional (SESAN), el 63.2% de los adultos, principalmente del área urbana, tiene sobrepeso u obesidad. La Federación Internacional de Diabetes estima que el 13.2% de los adultos guatemaltecos vive con diabetes (2024), una estimación construida con datos de países de la región. Y un estudio del INCAP, reportado por Prensa Libre en abril de 2026, encontró que el 5% de las mujeres guatemaltecas de 15 a 49 años vive con diabetes.</p>
+    <h2>Por qué prevenir hoy vale oro</h2>
+    <p>A esto se suma una realidad práctica: las camas de hospital y la atención de complicaciones graves cada día son más caras. Cuando llega un infarto, un derrame cerebral o una complicación avanzada, el impacto golpea no solo la salud sino también la economía familiar, con gastos difíciles de absorber.</p>
+    <p>La prevención es la vía real para que las personas y los países eviten caer en baches económicos asociados a enfermedades avanzadas. Hoy es el mejor momento para invertir en tu salud con controles periódicos, buena alimentación, movimiento y acompañamiento médico.</p>
+    <h2>En resumen</h2>
+    <ul class='resumen'><li>El síndrome metabólico se diagnostica con 3 de 5 criterios: cintura abdominal (desde 90 cm en hombres y 80 cm en mujeres en población latina), triglicéridos, colesterol HDL bajo, presión y glucosa en ayunas.</li><li>Hoy también se le llama síndrome cardiorrenal metabólico y se maneja por estadios, del 0 al 4.</li><li>Sentirse hecho leña puede tener que ver con un desajuste metabólico, pero muchas personas no sienten nada: los exámenes son los que confirman.</li><li>En Guatemala, el 63.2% de los adultos tiene sobrepeso u obesidad y se estima que el 13.2% vive con diabetes.</li><li>Frente al costo creciente de la hospitalización, prevenir hoy protege tu salud y evita baches económicos a futuro.</li></ul>
+    <h2>Preguntas frecuentes</h2>
+    <details class='faq'><summary>¿Cómo se diagnostica el síndrome metabólico?</summary><p>Con 3 o más de estos 5 criterios: cintura abdominal elevada, triglicéridos de 150 mg/dL o más, colesterol HDL bajo, presión de 130/85 mmHg o más y glucosa en ayunas de 100 mg/dL o más.</p></details><details class='faq'><summary>¿Tener solo la cintura elevada o los triglicéridos altos ya es síndrome metabólico?</summary><p>No por sí solo, pero es una alerta clara para evaluar el resto de componentes metabólicos en consulta y actuar a tiempo.</p></details><details class='faq'><summary>¿Por qué me siento cansado o de mal genio si todavía no tengo un diagnóstico grave?</summary><p>Porque la inflamación de bajo grado y las alteraciones metabólicas pueden afectar la energía, el sueño y el estado de ánimo antes de que ocurra un evento mayor. Aun así, el cansancio tiene muchas causas, y los exámenes son los que aclaran.</p></details><details class='faq'><summary>¿Conviene hacerse chequeos aunque me sienta bien?</summary><p>Sí. Muchos desajustes metabólicos avanzan en silencio durante años, y el chequeo anual ayuda a detectarlos temprano.</p></details>
+    <p>Si querés revisar tus exámenes y cortar esta cadena a tiempo, traé tus resultados a consulta en zona 10, agendá una cita a domicilio o por videollamada, o escribinos por WhatsApp para armar un plan claro.</p>
+    <p class="relacionado">También te puede interesar: <a href="/blog/peptidos-para-bajar-de-peso/">Péptidos para bajar de peso: ¿qué hace cada uno?</a></p>
+    <div class="fuentes"><h3>Fuentes</h3><ol><li><a href='https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.109.192644' target='_blank' rel='noopener'>Alberti KGMM y cols. Harmonizing the Metabolic Syndrome (definición internacional armonizada). Circulation, 2009.</a></li><li><a href='https://pubmed.ncbi.nlm.nih.gov/20863953/' target='_blank' rel='noopener'>Mottillo S y cols. The metabolic syndrome and cardiovascular risk: a systematic review and meta-analysis. J Am Coll Cardiol, 2010.</a></li><li><a href='https://pubmed.ncbi.nlm.nih.gov/42265997/' target='_blank' rel='noopener'>AHA/ACC/ADA/ASN. Guía 2026 del síndrome cardiovascular-renal-metabólico. J Am Coll Cardiol, junio de 2026.</a></li><li><a href='https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline%5Ctop-things-to-know' target='_blank' rel='noopener'>AHA/ACC. Guía 2025 de presión arterial alta: puntos clave.</a></li><li><a href='https://agn.gt/?p=334322' target='_blank' rel='noopener'>Agencia Guatemalteca de Noticias. SESAN: 63.2% de adultos con sobrepeso u obesidad (mayo de 2024).</a></li><li><a href='https://diabetesatlas.org/es/data-by-location/country/guatemala/' target='_blank' rel='noopener'>Federación Internacional de Diabetes. Atlas de la Diabetes: Guatemala.</a></li><li><a href='https://www.prensalibre.com/tema/incap/' target='_blank' rel='noopener'>Prensa Libre. El 5% de las mujeres guatemaltecas en edad reproductiva vive con diabetes, según estudio (2 de abril de 2026).</a></li></ol></div>
+    <p class="nota">Información general con fines educativos. No sustituye una consulta médica.</p>
+  </div>
+  <div class="cta"><p>¿Querés saber si tenés síndrome metabólico?</p><a class="btn" href="/#agenda">Agendar consulta</a></div>
+</div></article>
+</main>
+<footer><div class="w"><span>Dr. Óscar Figueroa C. · Especialista en salud metabólica · Col. 24266</span><span>Sitio por Mediteca</span></div></footer>
+</body>
+</html>
