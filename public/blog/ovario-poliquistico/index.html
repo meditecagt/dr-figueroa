@@ -8,6 +8,23 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1042851508882341');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1042851508882341&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ovario poliquístico (PMOS): qué es, tipos y tratamiento | Dr. Óscar Figueroa C.</title>
@@ -335,5 +352,12 @@ footer .redes{display:flex;gap:16px}footer .redes a{color:var(--teal);font-weigh
 </div></article>
 </main>
 <footer><div class="w"><span>Dr. Óscar Figueroa C. · Especialista en salud metabólica · Col. 24266</span><nav class="redes" aria-label="Redes sociales"><a href="https://www.facebook.com/OscarFigueroaMD" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/o.figueroa95/" target="_blank" rel="noopener">Instagram</a></nav><span>Sitio por Mediteca</span></div></footer>
+<script>
+// Meta: evento Contact al tocar cualquier botón de agendar (correo o WhatsApp)
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href^="mailto:"],a[href*="wa.me"],a[href*="api.whatsapp.com"]');
+  if(a&&window.fbq) fbq('track','Contact');
+});
+</script>
 </body>
 </html>
